@@ -1,14 +1,8 @@
 
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=900&color=01BABD&center=true&vCenter=true&width=650&lines=Computer+Science+Student;42+Amman+Student;Backend+%26+Full-Stack+Development;Algorithms+%7C+Machine+Learning;Always+Learning+%26+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&duration=3000\&pause=900\&color=01BABD\&center=true\&vCenter=true\&width=650\&lines=Computer+Science+Student;42+Amman+Student;Backend+%26+Full-Stack+Development;Algorithms+%7C+Machine+Learning;Always+Learning+%26+Building)" alt="Typing animation" />
-\</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=900&color=01BABD&center=true&vCenter=true&width=650&lines=Computer+Science+Student;42+Amman+Student;Backend+%26+Full-Stack+Development;Algorithms+%7C+Machine+Learning;Always+Learning+%26+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&duration=3000\&pause=900\&color=01BABD\&center=true\&vCenter=true\&width=650\&lines=Computer+Science+Student;42+Amman+Student;Backend+%26+Full-Stack+Development;Algorithms+%7C+Machine+Learning;Always+Learning+%26+Building)" alt="Typing animation" /> \</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/yx-up7](https://github.com/yx-up7)">\<img src="[https://img.shields.io/badge/GitHub-yx--up7-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-yx--up7-181717?style=for-the-badge\&logo=github)" />\</a>
-&#x20; \<a href="[https://www.linkedin.com/in/yanal-abo-abed-916992389/](https://www.linkedin.com/in/yanal-abo-abed-916992389/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />\</a>
-&#x20; \<a href="[https://www.instagram.com/yx__up/](https://www.instagram.com/yx__up/)">\<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram)" />\</a>
-\</p>
+\<p align="center">   \<a href="[https://github.com/yx-up7](https://github.com/yx-up7)">\<img src="[https://img.shields.io/badge/GitHub-yx--up7-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-yx--up7-181717?style=for-the-badge\&logo=github)" />\</a>   \<a href="[https://www.linkedin.com/in/yanal-abo-abed-916992389/](https://www.linkedin.com/in/yanal-abo-abed-916992389/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />\</a>   \<a href="[https://www.instagram.com/yx__up/](https://www.instagram.com/yx__up/)">\<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram)" />\</a> \</p>
 
 ---
 
@@ -190,7 +184,13 @@ Currently in development. I'm working on turning this idea into a complete softw
 
 ## 🤝 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/yx-up7](https://github.com/yx-up7)">\<img src="[https://img.shields.io/badge/GitHub-yx--up7-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-yx--up7-181717?style=for-the-badge\&logo=github)" />\</a>   \<a href="[https://www.linkedin.com/in/yanal-abo-abed-916992389/](https://www.linkedin.com/in/yanal-abo-abed-916992389/)">\<img src="[https://img.shields.io/badge/LinkedIn-Yanal%20Abed-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Yanal%20Abed-0A66C2?style=for-the-badge\&logo=linkedin)" />\</a>   \<a href="[https://www.instagram.com/yx__up/](https://www.instagram.com/yx__up/)">\<img src="[https://img.shields.io/badge/Instagram-yx__up-E4405F?style=for-the-badge&logo=instagram](https://img.shields.io/badge/Instagram-yx__up-E4405F?style=for-the-badge\&logo=instagram)" />\</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/yx-up7](https://github.com/yx-up7)">\<img src="[https://img.shields.io/badge/GitHub-yx--up7-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-yx--up7-181717?style=for-the-badge\&logo=github)" />\</a>
+&#x20; \<a href="[https://www.linkedin.com/in/yanal-abo-abed-916992389/](https://www.linkedin.com/in/yanal-abo-abed-916992389/)">\<img src="[https://img.shields.io/badge/LinkedIn-Yanal%20Abed-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Yanal%20Abed-0A66C2?style=for-the-badge\&logo=linkedin)" />\</a>
+&#x20; \<a href="[https://www.instagram.com/yx__up/](https://www.instagram.com/yx__up/)">\<img src="[https://img.shields.io/badge/Instagram-yx__up-E4405F?style=for-the-badge&logo=instagram](https://img.shields.io/badge/Instagram-yx__up-E4405F?style=for-the-badge\&logo=instagram)" />\</a>
+\</p>
 
-\<p align="center">   \*Learning by building. Improving through challenges. Creating with purpose.\* \</p>
+\<p align="center">
+&#x20; \*Learning by building. Improving through challenges. Creating with purpose.\*
+\</p>
 
